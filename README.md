@@ -1,16 +1,28 @@
-## Hi there 👋
+### Hi, I'm Bassel 👋
 
-<!--
-**Basselalshayeb2/Basselalshayeb2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Backend Engineer** · 6+ years building scalable microservice systems
+🎓 MSc, Saint Petersburg State University (SPbU) — graduated with honors (red diploma)
 
-Here are some ideas to get you started:
+- 🔧 Core stack: **Node.js · TypeScript · PHP/Laravel · Go**
+- 🗄️ Data & infra: PostgreSQL · MongoDB · Redis · RabbitMQ · Kafka · Docker · CI/CD
+- 🏗️ Focus: microservices, distributed systems, REST APIs, high-load platforms
+- 🤖 I build with AI assistants (Copilot, Claude/ChatGPT) in my daily workflow
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Selected work** (production code under NDA):
+- 🎰 iGaming platform — 10,000+ players, BGaming & Slotegrator integrations
+- 🍽️ POS system — 1,000+ restaurants
+- 🛰️ IoT & enterprise platforms — distributed, fault-tolerant services
+
+
+- 🔧 Core stack: **Node.js · TypeScript · PHP/Laravel · Go**
+- 🗄️ Data & infra: PostgreSQL · MongoDB · Redis · RabbitMQ · Kafka · Docker · CI/CD
+- 🏗️ Focus: microservices, distributed systems, REST APIs, high-load platforms
+- 🤖 I build with AI assistants (Copilot, Claude/ChatGPT) in my daily workflow
+
+**Selected work** (production code under NDA):
+- 🎰 iGaming platform — 10,000+ players, BGaming & Slotegrator integrations
+- 🍽️ POS system — 1,000+ restaurants
+- 🛰️ IoT & enterprise platforms — distributed, fault-tolerant services
+
+🌍 Arabic (native) · Russian (B2) · English (fluent)
+📫 [LinkedIn](http://linkedin.com/in/bassel-alshayeb-312a75130) · open to remote backend roles

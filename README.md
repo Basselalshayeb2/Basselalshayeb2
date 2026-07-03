@@ -24,5 +24,5 @@
 - 🍽️ POS system — 1,000+ restaurants
 - 🛰️ IoT & enterprise platforms — distributed, fault-tolerant services
 
-🌍 Arabic (native) · Russian (B2) · English (fluent)
+🌍 Arabic (native) · Russian (C1) · English (fluent)
 📫 [LinkedIn](http://linkedin.com/in/bassel-alshayeb-312a75130) · open to remote backend roles
